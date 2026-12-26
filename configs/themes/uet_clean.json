@@ -1,0 +1,33 @@
+{
+  "palette": {
+    "background": "#0B1626",
+    "surface": "#12243D",
+    "surface_alt": "#183052",
+    "border": "#2A4B75",
+    "primary": "#4DA3FF",
+    "secondary": "#38BDF8",
+    "accent": "#F5B841",
+    "success": "#34D399",
+    "danger": "#F87171",
+    "purple": "#A78BFA",
+    "text": "#F1F5F9",
+    "text_muted": "#94A3B8",
+    "uet_navy": "#004B87"
+  },
+  "typography": {
+    "font_vi": "Noto Sans",
+    "font_mono": "Noto Sans Mono",
+    "title_size": 36,
+    "heading_size": 28,
+    "body_size": 22,
+    "caption_size": 17,
+    "badge_size": 15
+  },
+  "layout": {
+    "frame_width": 14.222,
+    "frame_height": 8.0,
+    "safe_x": 0.7,
+    "safe_top": 1.15,
+    "safe_bottom": 0.75
+  }
+}

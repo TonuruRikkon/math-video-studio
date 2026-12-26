@@ -1,0 +1,36 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+build_preview/
+
+# Node / MathJax
+node_modules/
+
+# User lecture data, generated audio, renders, and outputs (keep repo tiny & private-safe)
+projects/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.zip
+*.pdf
+
+# Secrets & local env
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

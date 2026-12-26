@@ -1,0 +1,31 @@
+{
+  "description": "Từ điển chuẩn hóa phát âm Việt-Anh và ký hiệu toán học trước khi đưa vào TTS",
+  "replacements": {
+    "UET": "Trường Đại học Công nghệ",
+    "R^n": "R mũ n",
+    "R^m": "R mũ m",
+    "R^2": "R mũ 2",
+    "R^3": "R mũ 3",
+    "R^4": "R mũ 4",
+    "P_n": "P n",
+    "Nul A": "không gian hạch của A",
+    "Col A": "không gian cột của A",
+    "Row A": "không gian dòng của A",
+    "Ker T": "hạt nhân của T",
+    "Im T": "ảnh của T",
+    "Span": "x-pan",
+    "rank A": "hạng của A",
+    "nullity A": "số khuyết của A",
+    "dim V": "số chiều của V",
+    "dim H": "số chiều của H",
+    "LTI": "L T I",
+    "eigenvalue": "trị riêng",
+    "eigenvector": "vectơ riêng",
+    "gradient": "gra-đi-en",
+    "Hessian": "Héc-xi-an",
+    "Jacobian": "Gia-cô-bi-an",
+    "Gauss-Jordan": "Gau Gióc-đan",
+    "vectơ": "véc-tơ",
+    "Vectơ": "Véc-tơ"
+  }
+}

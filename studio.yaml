@@ -1,0 +1,43 @@
+# Cấu hình chung của Math Video Studio (chạy cục bộ)
+studio:
+  name: "UET Math Video Studio"
+  language: "vi"
+  fps_draft: 15
+  resolution_draft: [854, 480]     # -ql để duyệt nhanh
+  fps_final: 30
+  resolution_final: [1920, 1080]   # -qh / 1080p cho bản xuất bản
+  max_render_workers: 4            # Máy có 16 luồng CPU, 14GB RAM -> 4 worker là cân bằng nhất
+  theme: "configs/themes/uet_clean.json"
+  glossary: "configs/pronunciation_glossary.json"
+
+latex:
+  # auto: ưu tiên system_tex nếu có pdflatex + dvisvgm, ngược lại dùng mathjax cục bộ (Node)
+  backend: "auto"
+  node_script: "scripts/tex2svg.mjs"
+
+tts:
+  # vieneu: chạy LOCAL trên RTX 4050 (48kHz, song ngữ Việt–Anh, math_mode, rất nhanh!)
+  # edge_tts: giọng Việt cloud miễn phí (chậm hơn, cần mạng)
+  # silent: chế độ offline không tiếng để test bố cục/animation nhanh
+  provider: "vieneu"
+  vieneu_mode: "v3turbo"
+  vieneu_device: "cuda"
+  vieneu_voice: "Hải Đăng"        # Chạy `./run_studio.sh voices` để xem cả 25 giọng
+  vieneu_math_mode: true          # Tối ưu đọc biểu thức toán học
+  vieneu_temperature: 0.72        # Giảm nhẹ để giọng giảng ổn định, ít biến thiên lạ
+  vieneu_batch_size: 4
+  vieneu_ref_audio: ""            # Tùy chọn: đường dẫn file WAV 3–5s để clone giọng riêng
+  voice: "vi-VN-NamMinhNeural"    # Fallback khi dùng provider=edge_tts
+  rate: "+0%"
+  pitch: "+0Hz"
+  pad_start_sec: 0.35
+  pad_end_sec: 0.55
+
+video:
+  # auto: dùng h264_nvenc trên RTX 4050 nếu sẵn sàng, tự fallback sang libx264
+  encoder: "auto"
+  audio_sample_rate: 48000
+  target_lufs: -16.0
+  voice_polish: true              # Cắt ù trầm + nén động nhẹ giúp giọng dày và đều hơn
+  burn_subtitles: false           # Xuất file .srt riêng (sạch hơn cho YouTube/học tập)
+  subtitle_max_chars: 68

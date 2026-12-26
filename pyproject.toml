@@ -1,0 +1,31 @@
+[project]
+name = "math-video-studio"
+version = "0.2.0"
+description = "Local industrial AI pipeline for STEM/Math university lecture explainer videos"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "manim>=0.18.1",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "pypdf>=5.0",
+    "pillow>=10.0",
+    "numpy>=1.26",
+    "edge-tts>=6.1.12",
+    "rich>=13.7",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+app = ["gradio>=5.0"]
+vieneu-cpu = ["vieneu>=3.0"]
+vieneu-gpu = ["vieneu[cuda]>=3.0"]
+
+[project.scripts]
+mvs = "studio.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["studio*"]

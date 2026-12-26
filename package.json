@@ -1,0 +1,10 @@
+{
+  "name": "math-video-studio-tex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline LaTeX-to-SVG engine using MathJax (zero TeX Live required)",
+  "dependencies": {
+    "mathjax-full": "^3.2.2"
+  }
+}
